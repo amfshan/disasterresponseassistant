@@ -1,0 +1,7 @@
+{
+  "name": "Disaster Response Assistant",
+  "description": "An applet that helps residents in disaster‐affected areas by processing images and audio to assess damage and guide emergency response.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
